@@ -65,11 +65,11 @@ public final class Help {
               --init-instructions       Send summary-format rules once per session
               --compact-after <N>       Recycle ACP session every N tasks
               --fix-output-lines <N>    Cap retry test output (default: 200; 0 = unbounded)
-              --max-tokens <N>          Stop the run once estimated tokens cross N
+              --max-tokens <N>          Stop the run once token usage crosses N (agent-reported when available)
               --dry-run-tokens          Estimate prompt tokens without invoking the agent
 
             Configuration precedence (low → high):
-              AICOMPANION_<KEY> env var  →  .aicompanion.yml  →  --flag
+              built-in default  →  .aicompanion.yml  →  AICOMPANION_<KEY> env var  →  CLI flag
 
             For commands inside the REPL, run `aicompanion` then type `help`.
             See README.md for full configuration reference.""" + skillSection;
